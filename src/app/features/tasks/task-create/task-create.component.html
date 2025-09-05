@@ -1,0 +1,8 @@
+<h2>Create Task</h2>
+<input [(ngModel)]="title" placeholder="Task title" />
+<select [(ngModel)]="priority">
+  <option value="low">Low</option>
+  <option value="medium">Medium</option>
+  <option value="high">High</option>
+</select>
+<button (click)="saveTask()">Save</button>

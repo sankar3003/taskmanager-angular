@@ -1,0 +1,6 @@
+<h2>Task List</h2>
+<div *ngFor="let task of tasks$ | async" class="task">
+  <b>{{ task.title }}</b> - {{ task.status }} - {{ task.priority }}
+  <button (click)="deleteTask(task.id)">Delete</button>
+</div>
+<a routerLink="/tasks/task-create">+ Add Task</a>
